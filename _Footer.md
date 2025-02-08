@@ -53,7 +53,7 @@ Mitigating these "God Tier" CVEs requires prompt action, including applying patc
 5. **Security Blogs and Publications**: Stay updated with the latest vulnerabilities and security trends through reputable blogs such as Krebs on Security and The Hacker News.
 
 ### Contact Information
-For further information or inquiries, please contact the project maintainers at [email@example.com](mailto:email@example.com).
+For further information or inquiries, please contact the project maintainers at [lufyking354@gmail.com](mailto:email@example.com).
 
 ### License
 This documentation is licensed under the MIT License. See [LICENSE](LICENSE) for more details.
